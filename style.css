@@ -1,0 +1,36 @@
+.container{
+    width: 60vw;
+    height: 40vh;
+    background-color: aqua;
+    position: relative;
+}
+.box{
+    width: 40px;
+    height: 40px;
+    background-color: blue;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+    border-radius: 90px;
+    animation: bouncingAnimateX 3s linear infinite,bouncingAnimateY 1S ease-out infinite alternate;
+}
+@keyframes bouncingAnimateX{
+    from{
+        left: 0;
+
+    }
+    to{
+        left: 100%;
+
+    }
+}
+@keyframes bouncingAnimateY{
+    from{
+        bottom: 0;
+
+    }
+    to{
+        bottom: 100%;
+
+    }
+}
